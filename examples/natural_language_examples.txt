@@ -1,0 +1,82 @@
+# Natural Language Query Examples
+# These are examples of natural language queries you can try with the AI-powered Database CLI
+
+## User-related queries
+Show me all users who signed up in the last month
+Find users with more than 10 posts
+Get the top 5 most active users
+List users who haven't logged in for 30 days
+Find users by email domain
+Show me users and their post counts
+
+## Post-related queries
+Find all posts from last week
+Show me the most popular posts
+Get posts with more than 100 likes
+Find posts by specific user
+List posts in the technology category
+Show me posts with comments
+
+## Analytics queries
+How many users signed up each day this month?
+What's the average number of posts per user?
+Show me the growth rate of users over time
+Find the most active hours for posts
+Calculate engagement rate by post category
+Get user retention statistics
+
+## Complex queries
+Find users who posted in multiple categories
+Show me the relationship between post length and engagement
+Find users who are both authors and commenters
+Get the most influential users based on likes received
+Show me posts that received comments within the first hour
+Find users who haven't posted but have commented
+
+## Data exploration queries
+What tables are available in the database?
+Show me the structure of the users table
+What are the most common email domains?
+Find duplicate email addresses
+Show me the distribution of post lengths
+Get a summary of all data
+
+## Time-based queries
+Find posts from yesterday
+Show me user activity by hour of day
+Get posts from the last 7 days
+Find users who signed up between specific dates
+Show me the busiest posting days
+Get posts from a specific time range
+
+## Search and filter queries
+Find posts containing specific keywords
+Show me users with names starting with 'A'
+Find posts with titles longer than 50 characters
+Get users who haven't posted anything
+Show me posts with no comments
+Find users with specific status
+
+## Aggregation queries
+Count total users by status
+Calculate average posts per user
+Sum up total likes across all posts
+Find the maximum number of posts by any user
+Calculate the median post length
+Get the standard deviation of user activity
+
+## Join queries
+Show me users and their latest post
+Find posts with their author information
+Get comments with user details
+Show me categories with post counts
+Find users who liked their own posts
+Get posts with category and author info
+
+## Performance queries
+Find the slowest queries in the system
+Show me users with the most database activity
+Get posts that took longest to load
+Find the most resource-intensive operations
+Show me query execution statistics
+Get performance metrics by user 
